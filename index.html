@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joan Marc Pereira Losada</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%2306080c%27/%3E%3Cpath d=%27M4 18c5 0 6-7 10-7s6 10 10 6 4-4 4-4%27 fill=%27none%27 stroke=%27%235aa9ff%27 stroke-width=%272.5%27/%3E%3C/svg%3E">
+<meta name="description" content="AI Solutions Specialist & Entrepreneur — Voice AI, Generative & Agentic AI, Business Automation, SaaS Development, Technical Sales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exact, international — a solutions studio, not a template.
+   IDEA: a technical blueprint — layered system planes with a voice signal running through them.
+   PICTURE: titanium isometric planes, glass panels, one electric-blue signal; each case gets its own composition.
+   COLOUR and TYPE: black #06080c, navy #0b1730, titanium #aab3bf, glass, signal blue #5aa9ff; Instrument Serif + Inter.
+   LAYOUT: editorial bands, alternating featured cases, a filterable catalogue, case views on the hash. */
+:root{color-scheme:dark;--bg:#06080c;--bg2:#0a111d;--navy:#0b1730;--ink:#eef1f5;--mute:#a3acb9;--ti:#aab3bf;--line:#1b2432;--sig:#5aa9ff;--glass:rgba(22,36,62,.45)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,96px)}h2{font-size:clamp(34px,4.4vw,56px)}h3{font-size:30px}
+p{margin:0 0 14px;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-top:clamp(56px,8vw,112px);padding-bottom:clamp(56px,8vw,112px);border-top:1px solid var(--line)}
+.k{color:var(--ti);font-size:14px;margin-bottom:14px}.mute{color:var(--mute)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sig);outline-offset:3px;border-radius:6px}
+nav.top{position:sticky;top:0;z-index:20;background:rgba(6,8,12,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.brand{font-family:"Instrument Serif",serif;font-size:22px;text-decoration:none;margin-right:auto;min-height:44px;display:inline-flex;align-items:center}
+.links{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.links a:hover{color:var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;text-decoration:none;font:500 15px Inter,sans-serif;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
+.btn.pri{background:var(--ink);color:#06080c;border-color:var(--ink)}.btn:hover{border-color:var(--ti)}
+.hero{position:relative;padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero::before{content:"";position:absolute;inset:-20% -30% auto 30%;height:120%;background:radial-gradient(50% 50% at 60% 45%,rgba(40,90,170,.28),transparent 70%);pointer-events:none;z-index:-1}
+.hero .role{font-size:19px;color:var(--ti);margin:22px 0 8px}.hero .tags{color:var(--mute);font-size:15px;margin-bottom:30px}
+.stage{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;margin-left:auto}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.chip{position:absolute;padding:12px 16px;border-radius:14px;background:var(--glass);border:1px solid rgba(170,179,191,.22);backdrop-filter:blur(10px);font-size:14px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:float 7s ease-in-out infinite}
+.chip b{display:block;font-weight:500}.chip span{color:var(--mute);font-size:13px}
+.chip i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sig);margin-right:8px;box-shadow:0 0 10px var(--sig)}
+.c1{top:8%;left:2%}.c2{top:44%;right:0;animation-delay:-2s}.c3{bottom:6%;left:12%;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-8px)}}
+.sigl{stroke-dasharray:6 10;animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-160}}
+@media(prefers-reduced-motion:reduce){.sigl,.chip{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px;border-radius:14px;overflow:hidden}
+.facts div{background:var(--bg);padding:18px}.facts b{display:block;font:400 28px/1.1 "Instrument Serif",serif}.facts span{color:var(--mute);font-size:14px}
+.feat{display:grid;gap:clamp(56px,7vw,96px);margin-top:48px}
+.row{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.row:nth-child(even) .media{order:2}
+.media{display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#0d1b36,#070b14);aspect-ratio:16/10;position:relative;transition:transform .35s}
+.row:hover .media{transform:translateY(-4px)}
+.media img{width:100%;height:100%;object-fit:cover}.media svg{width:100%;height:100%;display:block}
+.media .lbl{position:absolute;left:14px;bottom:12px;font-size:12px;color:var(--mute);background:rgba(6,8,12,.7);padding:4px 10px;border-radius:999px}
+.row .cat{font-size:13px;color:var(--sig);margin-bottom:12px}.row h3{font-size:clamp(32px,3.4vw,44px);margin-bottom:14px}
+.row p{color:var(--mute)}.row .st{font-size:14px;color:var(--ti);margin:4px 0 18px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:32px 0 18px}
+.filters button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 14px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#06080c;border-color:var(--ink)}
+.cat-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cat-list li a{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 200px;gap:20px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline;transition:background .2s}
+.cat-list li a:hover{background:#0b1320}
+.cat-list .n{font:400 26px/1.1 "Instrument Serif",serif}.cat-list .d{color:var(--mute);font-size:15px}.cat-list .s{color:var(--ti);font-size:13px;text-align:right}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;margin-top:36px}
+.phone{border:1px solid var(--line);border-radius:28px;background:linear-gradient(170deg,#0e1a31,#080d17);padding:22px;min-height:440px;display:flex;flex-direction:column}
+.phone .hd{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-bottom:14px}
+.log{flex:1;display:flex;flex-direction:column;gap:10px;overflow:auto;max-height:340px;padding-right:4px}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45;animation:in .3s ease}
+.msg.a{background:#14284a;border:1px solid #23406c;align-self:flex-start}.msg.u{background:#1b222d;align-self:flex-end}
+.msg.sys{align-self:center;background:none;color:var(--sig);font-size:13px}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.intents{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.intents button{flex:none;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid #2a3a55;background:#0c1528;color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.intents button:hover{border-color:var(--sig)}
+.flow{border:1px solid var(--line);border-radius:18px;background:var(--bg2);padding:18px}
+.flow svg{width:100%;height:auto;display:block}.nd rect{transition:fill .3s,stroke .3s}.nd.on rect{fill:#13305e;stroke:var(--sig)}
+.sim{font-size:13px;color:var(--mute);margin-top:10px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.box{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg2)}.box h3{font-size:24px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.chips.t span{color:var(--mute);border-style:dashed}
+.tl{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.tl .d{color:var(--ti);font-size:14px;white-space:nowrap}.tl b{font-weight:600}.tl p{color:var(--mute);margin:4px 0 0;font-size:15px}
+.contact{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:24px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.case{display:none}body.casemode main>.home{display:none}body.casemode .case.on{display:block}
+.case header{padding-top:clamp(36px,6vw,80px);padding-bottom:28px}
+.back{display:inline-flex;min-height:44px;align-items:center;color:var(--mute);text-decoration:none;font-size:15px;margin-bottom:18px}
+.meta{display:flex;gap:8px 24px;flex-wrap:wrap;color:var(--ti);font-size:14px;margin-top:18px}
+.lead{font:400 clamp(22px,2.4vw,30px)/1.3 "Instrument Serif",serif;color:var(--ti);max-width:40ch;margin-top:18px}
+.qa{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 32px;border-top:1px solid var(--line);padding:22px 0}
+.qa h4{margin:0;font:500 15px/1.5 Inter,sans-serif;color:var(--ti)}.qa ul{margin:0;padding-left:18px}.qa li{margin-bottom:6px}
+.qa .tech span{display:inline-block;margin:0 6px 6px 0;font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px}
+.ev{margin:28px 0}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shots figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.shots figcaption{padding:10px 14px;font-size:13px;color:var(--mute)}.wide{grid-column:1/-1}
+.diagram{border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:16px}.diagram svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stats div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg2)}
+.stats b{display:block;font:400 44px/1 "Instrument Serif",serif}.stats span{color:var(--mute);font-size:14px}
+.note{border-left:2px solid var(--ti);padding:4px 0 4px 16px;color:var(--mute);font-size:15px;margin:20px 0}
+@media(max-width:900px){.hero,.cols,.row,.demo{grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .media{order:0}.stage{margin:0 auto;max-width:460px}.cat-list li a{grid-template-columns:minmax(0,1fr)}.cat-list .s{text-align:left}}
+@media(max-width:600px){nav.top .wrap{gap:0}.links{width:100%}.skills,.shots,.facts,.stats{grid-template-columns:minmax(0,1fr)}.tl li,.qa{grid-template-columns:minmax(0,1fr);gap:4px}.chip{font-size:12px;padding:8px 12px}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top">Joan Marc Pereira</a>
+  <div class="links"><a href="#work">Work</a><a href="#demo">Voice demo</a><a href="#catalogue">All projects</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</div></nav>
+<main>
+<div class="home">
+<section id="top" class="wrap hero">
+  <div>
+    <div class="k">Joan Marc Pereira Losada · Barcelona</div>
+    <h1>Building AI solutions businesses actually adopt.</h1>
+    <p class="role">AI Solutions Specialist &amp; Entrepreneur</p>
+    <p class="tags">Voice AI · Generative &amp; Agentic AI · Business Automation · SaaS Development · Technical Sales</p>
+    <div class="btns"><a class="btn pri" href="#work">See the work</a><a class="btn" href="#demo">Try the voice demo</a></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 560 560">
+      <defs>
+        <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2e4d"/><stop offset="1" stop-color="#0a1322"/></linearGradient>
+        <linearGradient id="ed" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#aab3bf" stop-opacity=".1"/><stop offset=".5" stop-color="#e6eaef" stop-opacity=".95"/><stop offset="1" stop-color="#aab3bf" stop-opacity=".1"/></linearGradient>
+        <g id="slab"><path d="M80 0 L280 -116 L480 0 L280 116 Z" fill="url(#pl)" stroke="#2d3d57"/><path d="M80 0 L80 14 L280 130 L280 116 Z" fill="#060a12"/><path d="M480 0 L480 14 L280 130 L280 116 Z" fill="#0c1525"/><path d="M80 0 L280 -116 L480 0" fill="none" stroke="url(#ed)" stroke-width="1.4"/></g>
+      </defs>
+      <use href="#slab" y="400"/><use href="#slab" y="300"/><use href="#slab" y="200"/>
+      <path class="sigl" d="M10 300 C 110 300 130 210 200 210 S 300 370 370 310 S 470 170 550 190" fill="none" stroke="#5aa9ff" stroke-width="2.4"/>
+      <circle cx="200" cy="210" r="13" fill="#5aa9ff" fill-opacity=".22"/><circle cx="200" cy="210" r="4.5" fill="#e6eaef"/><circle cx="370" cy="310" r="4.5" fill="#e6eaef"/>
+    </svg>
+    <div class="chip c1"><b><i></i>Voice agent</b><span>calls · rules · hand-off</span></div>
+    <div class="chip c2"><b>Automation</b><span>n8n · APIs · webhooks</span></div>
+    <div class="chip c3"><b>SaaS</b><span>data · maps · scoring</span></div>
+  </div>
+</section>
+
+<section id="about" class="band"><div class="wrap cols">
+  <div><div class="k">About</div><h2>Where technology meets the customer.</h2></div>
+  <div>
+    <p>I build and sell AI solutions for businesses. I find the process worth automating, design the agent or workflow that solves it, and make sure the client actually adopts it.</p>
+    <p>As an external partner of fonio.ai I personally sourced a client and ran the whole cycle: discovery, demo, proposal, configuration of their AI phone agent and hands-on training. Since May 2026 I work in sales and AI automation at Drivax (self-employed since June 2026). In 2026 I also built agents and automations for Aipat Capital and collaborate with researchers at the Universitat de Lleida (EPS) on AI-assisted mathematical research. Before that I led a hotel front-office team of five and worked in consultative wine sales.</p>
+    <p class="mute">Spanish and Catalan native · English C2 · EU citizen · Available immediately.</p>
+    <div class="facts" id="facts"></div>
+  </div>
+</div></section>
+
+<section id="work" class="band"><div class="wrap">
+  <div class="k">Selected work</div><h2>Real projects, shown as they are.</h2>
+  <p class="mute" style="margin-top:14px">Screenshots are authentic. Where a client or partner's data is private, the case uses diagrams marked as conceptual.</p>
+  <div class="feat" id="feat"></div>
+</div></section>
+
+<section id="demo" class="band"><div class="wrap">
+  <div class="k">Interactive demo</div><h2>How a voice agent handles a call.</h2>
+  <p class="mute" style="margin-top:14px">A scripted simulation with a fictional business, “Taller Demo”. It is not connected to any real agent or customer.</p>
+  <div class="demo">
+    <div class="phone" aria-live="polite">
+      <div class="hd"><span>Incoming call · simulation</span><span id="tm">00:00</span></div>
+      <div class="log" id="log"></div>
+      <div class="intents" id="intents"></div>
+    </div>
+    <div class="flow"><svg id="flowsvg" viewBox="0 0 520 380" role="img" aria-label="Call flow: greeting, intent detection, answer from knowledge base, booking, hand-off to staff, summary"></svg><div class="sim">The highlighted step follows the simulated call.</div></div>
+  </div>
+</div></section>
+
+<section id="catalogue" class="band"><div class="wrap">
+  <div class="k">All projects</div><h2>Everything, filterable.</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+  <ul class="cat-list" id="catlist"></ul>
+</div></section>
+
+<section id="expertise" class="band"><div class="wrap">
+  <div class="k">Expertise</div><h2>Applied in projects, and learned in training — kept apart.</h2>
+  <div class="skills">
+    <div class="box"><h3>Applied in real projects</h3><div class="chips" id="applied"></div></div>
+    <div class="box"><h3>Covered in training</h3><div class="chips t" id="trained"></div></div>
+    <div class="box"><h3>Business &amp; customer</h3><div class="chips" id="biz"></div></div>
+    <div class="box"><h3>Languages</h3><div class="chips"><span>Spanish — native</span><span>Catalan — native</span><span>English — C2</span></div></div>
+  </div>
+</div></section>
+
+<section id="experience" class="band"><div class="wrap cols">
+  <div><div class="k">Experience &amp; certifications</div><h2>A path through customers, sales and AI.</h2></div>
+  <div><ul class="tl" id="tl"></ul><h3 style="margin-top:40px">Certifications — UDIA</h3><ul class="tl" id="certs"></ul></div>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap">
+  <div class="k">Contact</div><h2>Let's build something people use.</h2>
+  <div class="contact"><a class="btn pri" href="https://www.linkedin.com/in/joan-marc-pereira-losada-1549b8349/">LinkedIn profile</a><span>jpereiralosada@gmail.com</span><span class="mute">CV available on request.</span></div>
+</div></section>
+</div>
+<div id="cases"></div>
+</main>
+<footer><div class="wrap">© 2026 Joan Marc Pereira Losada · Barcelona</div></footer>
+<script src="data/projects.js"></script>
+<script>
+{
+const P=(window.PROJECTS||[]).filter(p=>p.public),CATS=window.CATS||[];
+const catName=id=>(CATS.find(c=>c[0]===id)||[,''])[1];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const chain=(boxes,cap)=>{const w=920,h=170,bw=150,g=(w-boxes.length*bw)/(boxes.length+1);let s='';boxes.forEach((b,i)=>{const x=g+i*(bw+g);s+=`<rect x="${x}" y="45" width="${bw}" height="80" rx="12" fill="#0e1d39" stroke="#34435a"/><text x="${x+bw/2}" y="82" text-anchor="middle" fill="#eef1f5" font-size="15" font-family="Inter">${esc(b[0])}</text><text x="${x+bw/2}" y="104" text-anchor="middle" fill="#a3acb9" font-size="12" font-family="Inter">${esc(b[1])}</text>`;if(i<boxes.length-1)s+=`<line x1="${x+bw+6}" y1="85" x2="${x+bw+g-8}" y2="85" stroke="#5aa9ff" stroke-width="1.8" marker-end="url(#ar)"/>`});return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(cap)}"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5aa9ff"/></marker></defs>${s}</svg>`};
+const archSVG=()=>`<svg viewBox="0 0 640 400" role="img" aria-label="Conceptual SaaS architecture"><g font-family="Inter" text-anchor="middle">${[['Excel',170],['CSV',320],['PDF + OCR',470]].map(([t,x])=>`<rect x="${x-55}" y="40" width="110" height="44" rx="10" fill="#0e1d39" stroke="#34435a"/><text x="${x}" y="67" fill="#eef1f5" font-size="13">${t}</text><path d="M${x} 84 C ${x} 130 320 120 320 160" fill="none" stroke="#5aa9ff" stroke-width="1.6"/>`).join('')}<rect x="200" y="160" width="240" height="64" rx="14" fill="#13274a" stroke="#5aa9ff"/><text x="320" y="190" fill="#eef1f5" font-size="15">Normalise &amp; enrich</text><text x="320" y="210" fill="#a3acb9" font-size="12">clean · geolocate · validate</text>${[['Map',150],['Score & rank',320],['Reports',490]].map(([t,x])=>`<path d="M320 224 C 320 260 ${x} 260 ${x} 290" fill="none" stroke="#5aa9ff" stroke-width="1.6"/><rect x="${x-70}" y="290" width="140" height="50" rx="12" fill="#0e1d39" stroke="#34435a"/><text x="${x}" y="320" fill="#eef1f5" font-size="14">${t.replace('&','&amp;')}</text>`).join('')}<text x="320" y="380" fill="#7f8a99" font-size="12">Conceptual — no project data</text></g></svg>`;
+const productSVG=()=>`<svg viewBox="0 0 640 400" role="img" aria-label="Connected product: device, BLE, app, habit"><g font-family="Inter" text-anchor="middle"><rect x="70" y="90" width="90" height="220" rx="40" fill="#0e1d39" stroke="#aab3bf" stroke-opacity=".6"/><rect x="92" y="130" width="46" height="120" rx="20" fill="#13274a"/><text x="115" y="340" fill="#eef1f5" font-size="14">Device</text><path d="M170 200 L280 200" stroke="#5aa9ff" stroke-width="2" stroke-dasharray="5 7" fill="none"/><text x="225" y="188" fill="#a3acb9" font-size="12">BLE</text><rect x="290" y="70" width="140" height="260" rx="24" fill="#0b1426" stroke="#34435a"/><rect x="306" y="100" width="108" height="40" rx="8" fill="#13274a"/><rect x="306" y="150" width="108" height="70" rx="8" fill="#0e1d39" stroke="#23406c"/><rect x="306" y="230" width="50" height="40" rx="8" fill="#0e1d39"/><rect x="364" y="230" width="50" height="40" rx="8" fill="#0e1d39"/><text x="360" y="355" fill="#eef1f5" font-size="14">App</text><path d="M440 200 L500 200" stroke="#5aa9ff" stroke-width="2" fill="none"/><circle cx="540" cy="185" r="22" fill="#13274a" stroke="#aab3bf" stroke-opacity=".6"/><path d="M505 250 C 505 215 575 215 575 250" fill="#13274a" stroke="#aab3bf" stroke-opacity=".6"/><text x="540" y="290" fill="#eef1f5" font-size="14">Habit</text><text x="320" y="390" fill="#7f8a99" font-size="12">Conceptual diagram</text></g></svg>`;
+const voiceSVG=()=>`<svg viewBox="0 0 640 400" role="img" aria-label="Voice agent call flow"><g font-family="Inter" text-anchor="middle"><rect x="40" y="60" width="150" height="280" rx="28" fill="#0b1426" stroke="#34435a"/><rect x="58" y="96" width="114" height="34" rx="12" fill="#14284a"/><rect x="74" y="140" width="98" height="34" rx="12" fill="#1b222d"/><rect x="58" y="184" width="114" height="34" rx="12" fill="#14284a"/><text x="115" y="300" fill="#a3acb9" font-size="12">call</text>${[['Understand',120],['Knowledge base',200],['Book / act',280]].map(([t,y])=>`<path d="M190 200 C 240 200 250 ${y} 290 ${y}" fill="none" stroke="#5aa9ff" stroke-width="1.6"/><rect x="290" y="${y-22}" width="160" height="44" rx="12" fill="#0e1d39" stroke="#34435a"/><text x="370" y="${y+5}" fill="#eef1f5" font-size="14">${t}</text>`).join('')}<path d="M450 200 L520 200" stroke="#5aa9ff" stroke-width="1.6" fill="none"/><rect x="520" y="170" width="100" height="60" rx="12" fill="#13274a" stroke="#5aa9ff"/><text x="570" y="198" fill="#eef1f5" font-size="13">Staff</text><text x="570" y="216" fill="#a3acb9" font-size="11">hand-off</text><text x="320" y="390" fill="#7f8a99" font-size="12">Conceptual — client data private</text></g></svg>`;
+const funnelSVG=()=>`<svg viewBox="0 0 640 400" role="img" aria-label="Instagram to website to WhatsApp customer journey"><g font-family="Inter" text-anchor="middle">${[['Instagram','content · ads',110],['Website','services · form',320],['WhatsApp','conversation',530]].map(([a,b,x],i)=>`<rect x="${x-90}" y="140" width="180" height="110" rx="18" fill="#0e1d39" stroke="${i===1?'#5aa9ff':'#34435a'}"/><text x="${x}" y="190" fill="#eef1f5" font-size="18">${a}</text><text x="${x}" y="215" fill="#a3acb9" font-size="13">${b}</text>`).join('')}<path d="M200 195 L230 195" stroke="#5aa9ff" stroke-width="2"/><path d="M410 195 L440 195" stroke="#5aa9ff" stroke-width="2"/><text x="320" y="320" fill="#7f8a99" font-size="12">Customer journey designed — conceptual diagram</text></g></svg>`;
+const labSVG=()=>`<svg viewBox="0 0 640 400" role="img" aria-label="Experimental interfaces"><g>${[0,1,2].map(i=>`<rect x="${70+i*40}" y="${60+i*40}" width="380" height="240" rx="16" fill="${['#0b1426','#0e1d39','#13274a'][i]}" stroke="#34435a"/>`).join('')}<rect x="170" y="160" width="380" height="36" rx="10" fill="#0b1426"/><circle cx="190" cy="178" r="5" fill="#5aa9ff"/><rect x="170" y="210" width="230" height="10" rx="5" fill="#2c4a78"/><rect x="170" y="232" width="300" height="10" rx="5" fill="#22344f"/><rect x="170" y="254" width="180" height="10" rx="5" fill="#22344f"/></g><text x="320" y="385" text-anchor="middle" fill="#7f8a99" font-size="12" font-family="Inter">Conceptual</text></svg>`;
+const media=p=>{if(p.shots&&p.shots.length)return `<img src="${p.shots[0][0]}" alt="${esc(p.name)} — ${esc(p.shots[0][1])}">`;const m={arch:archSVG,product:productSVG,voice:voiceSVG,marketing:funnelSVG,lab:labSVG}[p.layout];return m?m():`<div style="padding:24px">${chain([['Question',''],['Explore','AI'],['Review',''],['Validate','']],'Workflow')}</div>`};
+$('facts').innerHTML=[[P.length+' projects','documented in this portfolio'],['Voice AI','phone agent configured for a client'],['3','UDIA certifications in applied AI']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+$('feat').innerHTML=P.filter(p=>p.featured).map(p=>`<article class="row"><a class="media" href="#${p.id}" aria-label="Open the ${esc(p.name)} case">${media(p)}</a><div><div class="cat">${esc(catName(p.cat))}</div><h3>${esc(p.name)}</h3><p>${esc(p.tagline)}</p><div class="st">${esc(p.when)} · ${esc(p.status)}</div><a class="btn" href="#${p.id}">Read the case</a></div></article>`).join('');
+let cur='all';const used=CATS.filter(c=>P.some(p=>p.cat===c[0]));
+const drawCat=()=>{$('filters').innerHTML=[['all','All']].concat(used).map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===cur}">${esc(c[1])}</button>`).join('');$('catlist').innerHTML=P.filter(p=>cur==='all'||p.cat===cur).map(p=>`<li><a href="#${p.id}"><span class="n">${esc(p.name)}</span><span class="d">${esc(p.tagline)}</span><span class="s">${esc(catName(p.cat))} · ${esc(p.status)}</span></a></li>`).join('')};
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawCat()});drawCat();
+const li=v=>Array.isArray(v)?`<ul>${v.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p>${esc(v)}</p>`;
+const gallery=p=>`<div class="shots">${p.shots.map((s,i)=>`<figure class="${i===0?'wide':''}"><img src="${s[0]}" alt="${esc(p.name)} — ${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('')}</div>`;
+const statsBlock=p=>p.stats?`<div class="stats" style="margin-bottom:16px">${p.stats.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('')}</div>`:'';
+const evidence=p=>statsBlock(p)+evidence0(p);
+const evidence0=p=>{
+ const sh=p.shots&&p.shots.length?gallery(p):'';
+ if(p.layout==='gallery')return sh+`<p class="cap">${esc(p.evidence)}</p>`;
+ if(p.layout==='arch')return `<div class="diagram">${archSVG()}</div><p class="cap">${esc(p.evidence)}</p>`;
+ if(p.layout==='voice')return `<div class="diagram">${voiceSVG()}</div>${sh}<p class="note">Try the <a href="#demo">interactive voice-agent simulation</a> — fictional data, no real agent connected.</p><p class="cap">${esc(p.evidence)}</p>`;
+ if(p.layout==='marketing')return `<div class="diagram">${funnelSVG()}</div><div style="margin-top:16px">${sh}</div><p class="cap">${esc(p.evidence)}</p>`;
+ if(p.layout==='lab')return (sh||`<div class="diagram">${labSVG()}</div>`)+`<p class="cap">${esc(p.evidence)}</p>`;
+ if(p.layout==='product'){return `<div class="diagram" style="margin-top:16px">${productSVG()}</div>${sh}<p class="cap">${esc(p.evidence)}</p>`}
+ return `<div class="diagram">${chain([['Question','open problem'],['Explore','AI agents'],['Review','structured proof'],['Separate','proof vs conjecture'],['Validate','researchers']],'Workflow')}</div><p class="cap">${esc(p.evidence)}</p>`};
+$('cases').innerHTML=P.map(p=>`<article class="case wrap" id="case-${p.id}" aria-labelledby="h-${p.id}"><header><a class="back" href="#work">← All work</a><div class="k">${esc(catName(p.cat))}</div><h1 id="h-${p.id}">${esc(p.name)}</h1><p class="lead">${esc(p.tagline)}</p><div class="meta"><span>${esc(p.when)}</span><span>${esc(p.role)}</span><span>${esc(p.status)}</span></div>${p.consent==='pending'?'<p class="note">Private preview: public release pending the client\'s consent.</p>':''}</header>
+<div class="qa"><h4>Context</h4><div>${li(p.context)}</div></div><div class="qa"><h4>Problem</h4><div>${li(p.problem)}</div></div><div class="qa"><h4>Solution</h4><div>${li(p.solution)}</div></div><div class="qa"><h4>Implementation</h4><div>${li(p.impl)}</div></div><div class="qa"><h4>My contribution</h4><div>${li(p.contribution)}</div></div><div class="qa"><h4>Technologies</h4><div class="tech">${p.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><div class="qa"><h4>Results</h4><div>${li(p.results)}</div></div>
+<div class="ev">${evidence(p)}</div><p style="margin:32px 0 64px"><a class="btn" href="#work">← Back to work</a></p></article>`).join('');
+const NODES=[['greet','Greeting',260,40],['intent','Understand intent',260,120],['kb','Knowledge base',100,220],['book','Book appointment',260,220],['hand','Hand-off to staff',420,220],['sum','Summary to business',260,330]];
+$('flowsvg').innerHTML='<g font-family="Inter" text-anchor="middle">'+[['greet','intent'],['intent','kb'],['intent','book'],['intent','hand'],['kb','sum'],['book','sum'],['hand','sum'],['kb','hand']].map(([a,b])=>{const A=NODES.find(n=>n[0]===a),B=NODES.find(n=>n[0]===b);return A[3]===B[3]?`<path d="M${A[2]+78} ${A[3]} L ${B[2]-78} ${B[3]}" fill="none" stroke="#2c4a78" stroke-width="1.6" stroke-dasharray="4 5"/>`:`<path d="M${A[2]} ${A[3]+22} C ${A[2]} ${A[3]+60} ${B[2]} ${B[3]-40} ${B[2]} ${B[3]-22}" fill="none" stroke="#2c4a78" stroke-width="1.6"/>`}).join('')+NODES.map(n=>`<g class="nd" id="nd-${n[0]}"><rect x="${n[2]-78}" y="${n[3]-22}" width="156" height="44" rx="12" fill="#0e1d39" stroke="#34435a"/><text x="${n[2]}" y="${n[3]+5}" fill="#eef1f5" font-size="13">${n[1]}</text></g>`).join('')+'</g>';
+const on=id=>{document.querySelectorAll('.nd').forEach(n=>n.classList.toggle('on',n.id==='nd-'+id))};
+const S={hours:{u:'What time do you open on Saturday?',a:['On Saturdays Taller Demo is open from 9:00 to 14:00. Is there anything else I can help with?'],path:['intent','kb']},
+ book:{u:'I would like an appointment for a car service.',a:['Of course. I have Tuesday at 10:00 or Wednesday at 16:30. Which suits you?','Booked for Tuesday at 10:00. You will receive a confirmation message.'],path:['intent','book']},
+ price:{u:'How much does a full car service cost?',a:['Prices depend on the model and the car, so I will pass your request to the team for a quote. Can I take your name and number?'],path:['intent','kb','hand']},
+ human:{u:'Can I speak to a person, please?',a:['Sure. I am transferring you to a member of the team now.'],path:['intent','hand']}};
+const L=$('log');let t0=0,timer=null,busy=false;
+const add=(cls,txt)=>{const d=document.createElement('div');d.className='msg '+cls;d.textContent=txt;L.appendChild(d);L.scrollTop=L.scrollHeight};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const tick=()=>{t0++;$('tm').textContent=String(Math.floor(t0/60)).padStart(2,'0')+':'+String(t0%60).padStart(2,'0')};
+const intents=[['hours','Opening hours'],['book','Book an appointment'],['price','Ask for a price'],['human','Speak to a person']];
+const showIntents=extra=>{$('intents').innerHTML=intents.map(i=>`<button type="button" data-i="${i[0]}">${i[1]}</button>`).join('')+(extra?'<button type="button" data-i="again">New call</button>':'')};
+const reset=()=>{L.innerHTML='';t0=0;clearInterval(timer);timer=setInterval(tick,1000);add('sys','Simulation · fictional business');add('a','Hello, you are through to Taller Demo. How can I help you today?');on('greet');showIntents(false)};
+$('intents').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||busy)return;if(b.dataset.i==='again'){reset();return}busy=true;const s=S[b.dataset.i];add('u',s.u);for(const n of s.path){on(n);await sleep(650)}for(const a of s.a){add('a',a);await sleep(900)}on('sum');add('sys','Call summary sent to the business');busy=false;showIntents(true)});
+reset();
+const A=['AI agents','Voice AI (fonio.ai)','Prompt & context engineering','Function calling','Model Context Protocol (MCP)','n8n','APIs & webhooks','Claude Code','GitHub','Playwright','Supabase','Lovable','React','TypeScript','Python','OCR','Leaflet / OpenStreetMap','CAD / 3D'];
+const T=['RAG & embeddings','Vector databases','Evals','LangChain','LlamaIndex','FastAPI','Docker','AWS · GCP · Azure','Make','Vapi','AI video production'];
+const B=['Consultative selling','Customer acquisition','Customer onboarding & training','Technical support','Negotiation','Team leadership','Project leadership','Entrepreneurship'];
+const ch=a=>a.map(x=>`<span>${esc(x)}</span>`).join('');$('applied').innerHTML=ch(A);$('trained').innerHTML=ch(T);$('biz').innerHTML=ch(B);
+const E=[['2026 –','External Partner — Voice AI & Business Development','fonio.ai · external partnership, not employment'],['May 2026 –','Sales & AI Automation','Drivax · self-employed since June 2026'],['2026','AI & Automation','Aipat Capital SL'],['2024 – 2025','Automotive ECU Remapping Technician','BR-Performance'],['2023 – 2024','Head of Reception / Front Office Manager','Altafulla Mar Hotel · team of five'],['2023','Wine Sales & Sommelier','CAL SERAFI SL']];
+$('tl').innerHTML=E.map(e=>`<li><span class="d">${esc(e[0])}</span><div><b>${esc(e[1])}</b><p>${esc(e[2])}</p></div></li>`).join('');
+$('certs').innerHTML=['Expert in Generative AI, Automation and SaaS Creation','Agentic AI and Process Automation','Audiovisual Production with AI'].map(c=>`<li><span class="d">UDIA</span><div><b>${esc(c)}</b></div></li>`).join('');
+const route=()=>{const h=location.hash.slice(1);const p=P.find(x=>x.id===h);document.querySelectorAll('.case').forEach(c=>c.classList.toggle('on',!!p&&c.id==='case-'+p.id));document.body.classList.toggle('casemode',!!p);if(p){window.scrollTo(0,0);document.title=p.name+' — Joan Marc Pereira'}else{document.title='Joan Marc Pereira Losada';const el=h&&document.getElementById(h);if(el)el.scrollIntoView()}};
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
